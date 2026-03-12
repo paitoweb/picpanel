@@ -1,0 +1,12 @@
+.debug.json
+debug.json
+main.js
+node_modules
+.DS_Store
+.idea/
+.vscode/
+yarn-error.log
+npm-debug.log*
+99c472d8eea517c0cbdcfad257453eb6.png
+38223dd38f0d728a5de466b8304e9714.png
+e1804b162ca39576121f81b9fe3351fb.png

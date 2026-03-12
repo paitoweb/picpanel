@@ -1,0 +1,8 @@
+.xdignore
+.gitignore
+src/
+node_modules/
+package.json
+webpack.config.js
+README.md
+docs/

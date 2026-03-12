@@ -1,0 +1,82 @@
+.panel {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+    overflow: hidden;
+}
+
+.auto-apply {
+    background-color: rgba(255, 255, 255, 0);
+    width: 32px;
+    height: 32px;
+    position: relative;
+}
+.auto-apply .lente {
+    display: block;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 32px;
+    height: 32px;
+}
+.auto-apply .default {
+    opacity: 1;
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+}
+.auto-apply .hover {
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+}
+.auto-apply:hover .default {
+    opacity: 0;
+}
+
+.reset {
+    background-color: rgba(255, 255, 255, 0);
+    width: 32px;
+    height: 32px;
+    position: relative;
+}
+.reset .lente {
+    display: block;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 32px;
+    height: 32px;
+}
+.reset .default {
+    opacity: 1;
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+}
+.reset .hover {
+    display: block;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+}
+.reset:hover .default {
+    opacity: 0;
+}
+.store-link {
+    color: #417BF7;
+    text-decoration: underline;
+}
