@@ -10,7 +10,9 @@ The code is publicly visible for portfolio and historical reference purposes, un
 
 ![PicPanel icon](images/icon@72px.png)
 
-## Screenshots
+![PicPanel workflow preview](docs/media/preview.gif)
+
+## Feature Preview
 
 <p>
   <a href="docs/media/01-image-preview.png">
@@ -19,25 +21,12 @@ The code is publicly visible for portfolio and historical reference purposes, un
   <a href="docs/media/02-color-balancing-shading-tint.png">
     <img src="docs/media/02-color-balancing-shading-tint.png" alt="PicPanel color balancing, shading and tint" width="420">
   </a>
-</p>
-
-<p>
-  <sub>1. Image Preview</sub> &nbsp;&nbsp;&nbsp;&nbsp;
-  <sub>2. Color Balancing, Shading and Tint</sub>
-</p>
-
-<p>
   <a href="docs/media/03-exposure-contrast.png">
     <img src="docs/media/03-exposure-contrast.png" alt="PicPanel exposure and contrast" width="420">
   </a>
   <a href="docs/media/04-filters.png">
     <img src="docs/media/04-filters.png" alt="PicPanel filters" width="420">
   </a>
-</p>
-
-<p>
-  <sub>3. Exposure and Contrast</sub> &nbsp;&nbsp;&nbsp;&nbsp;
-  <sub>4. Filters</sub>
 </p>
 
 ## Overview
